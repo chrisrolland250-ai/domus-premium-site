@@ -15,13 +15,13 @@ $date = date('d/m/Y H:i');
 $clientPayload = [
     'sender' => [
         'name'  => 'Domus Premium',
-        'email' => 'domuspremium35@gmail.com'
+        'email' => 'contact@domuspremium.fr'
     ],
     'to' => [
         ['email' => $email, 'name' => $nom]
     ],
     'replyTo' => [
-        'email' => 'domuspremium35@gmail.com',
+        'email' => 'contact@domuspremium.fr',
         'name'  => 'Domus Premium'
     ],
     'subject' => 'Domus Premium – Nous avons bien reçu votre demande',
@@ -45,10 +45,10 @@ $clientPayload = [
 $internePayload = [
     'sender' => [
         'name'  => 'Domus Premium',
-        'email' => 'domuspremium35@gmail.com'
+        'email' => 'contact@domuspremium.fr'
     ],
     'to' => [
-        ['email' => 'domuspremium35@gmail.com', 'name' => 'Domus Premium']
+        ['email' => 'contact@domuspremium.fr', 'name' => 'Domus Premium']
     ],
     'subject' => '[Domus Premium] Nouvelle demande via le site',
     'htmlContent' => "
@@ -96,6 +96,6 @@ $okInterne = sendBrevoEmail($apiKey, $internePayload);
 if ($okClient && $okInterne) {
     echo 'Merci, votre demande a bien été envoyée. Domus Premium vous contactera rapidement.';
 } else {
-    echo "Une erreur est survenue lors de la tentative d'envoi de votre demande. Vous pouvez également nous contacter directement à domuspremium35@gmail.com.";
+    echo "Une erreur est survenue lors de la tentative d'envoi de votre demande. Vous pouvez également nous contacter directement à contact@domuspremium.fr.";
 }
 ?>
