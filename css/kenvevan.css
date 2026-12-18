@@ -1,0 +1,329 @@
+
+.kenvevan .nav{padding:18px 20px;min-height:90px;position:relative}.kenvevan .brand span{font-size:clamp(1.05rem,2vw,1.65rem);white-space:nowrap}.kenvevan .nav-links{gap:16px}.kenvevan .nav-links a{font-size:.92rem}.kenvevan .hero{padding:72px 0;background:linear-gradient(180deg,#fff,#f3f6fb)}.kenvevan .hero h1{font-size:clamp(2rem,4vw,3.8rem);overflow-wrap:anywhere}.kenvevan .tagline{font-size:clamp(1.2rem,2vw,1.65rem);color:var(--navy);font-weight:700;line-height:1.4}.kenvevan .eyebrow{font-size:.8rem;text-transform:uppercase;letter-spacing:2px;color:var(--muted);font-weight:700}.kenvevan .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}.kenvevan .hero .btn-outline{color:var(--navy);border-color:var(--navy)}.kenvevan .hero .btn-outline:hover{background:var(--navy);color:#fff}.kenvevan .hero-aside{background:linear-gradient(145deg,#0e2a47,#122f54);border-radius:24px;padding:38px;color:#fff;box-shadow:var(--shadow)}.kenvevan .hero-aside h2{color:#fff}.kenvevan .hero-aside .gold{color:#e7c777}.kenvevan .hero-aside hr{border:0;border-top:1px solid #ffffff30;margin:24px 0}.kenvevan .hero-aside p{color:#dbe5f1}.kenvevan .two-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}.kenvevan .card{padding:28px}.kenvevan .steps{grid-template-columns:repeat(4,minmax(0,1fr))}.kenvevan .dark .card{color:var(--ink)}.kenvevan .dark .section-lead{color:#dbe5f1}.kenvevan .dark .btn-gold{color:var(--navy)}.kenvevan .wide-copy{max-width:820px}.kenvevan .email{overflow-wrap:anywhere;color:var(--gold-2);font-weight:700}.kenvevan .fineprint{font-size:.9rem;color:var(--muted)}.kenvevan .site-footer .brand-name{font-weight:800;font-size:1.25rem;color:white}.kenvevan a:focus-visible,.kenvevan button:focus-visible,.kenvevan summary:focus-visible{outline:3px solid #c8a046;outline-offset:4px}.kenvevan details{background:#fff;border-radius:12px;padding:18px 22px;margin:12px 0;box-shadow:var(--shadow)}.kenvevan summary{cursor:pointer;font-weight:700}.kenvevan details p{margin-bottom:0}.kenvevan .section{padding:58px 0}@media(max-width:1050px){.kenvevan .nav-toggle{display:block}.kenvevan .nav-links{position:absolute;top:100%;left:0;right:0;display:grid;gap:10px;padding:16px 20px;background:var(--navy);opacity:0;pointer-events:none;transform:translateY(-8px)}.kenvevan .nav-links.is-open{opacity:1;pointer-events:auto;transform:none}.kenvevan .steps{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:720px){.kenvevan .hero{padding:40px 0}.kenvevan .two-cards,.kenvevan .steps{grid-template-columns:1fr}.kenvevan .hero-aside{padding:26px}.kenvevan .section{padding:40px 0}.kenvevan .hero h1{font-size:2rem}.kenvevan .nav{min-height:74px}}
+
+.kenvevan .hero-profiles{display:grid;gap:28px;margin-top:28px}.kenvevan .hero-profile h2{font-size:1.45rem;margin-bottom:10px}.kenvevan .hero-profile p{margin:0 0 16px}.kenvevan .hero-profile+.hero-profile{border-top:1px solid #d5deea;padding-top:26px}
+
+/* Deux parcours de même largeur sous le titre et l’accroche. */
+.kenvevan .kenvevan-hero-content{position:relative;z-index:2}
+.kenvevan .hero-profiles{grid-template-columns:repeat(2,minmax(0,1fr));gap:44px;margin-top:38px;align-items:stretch}
+.kenvevan .hero-profile{display:flex;flex-direction:column;align-items:flex-start}
+.kenvevan .hero-profile p{flex:1;line-height:1.75}
+.kenvevan .hero-profile+.hero-profile{border-top:0;padding-top:0;border-left:1px solid #d5deea;padding-left:44px}
+.kenvevan .hero-profile .btn{min-width:132px;text-align:center}
+@media(max-width:720px){.kenvevan .hero-profiles{grid-template-columns:1fr;gap:26px;margin-top:28px}.kenvevan .hero-profile+.hero-profile{border-left:0;padding-left:0;border-top:1px solid #d5deea;padding-top:26px}}
+
+/* Titre et accroche centrés, textes des parcours alignés à gauche. */
+.kenvevan .hero-copy > .eyebrow,.kenvevan .hero-copy > h1,.kenvevan .hero-copy > .tagline{text-align:center}
+
+/* Bulles de conversation : titres lisibles et texte HTML sélectionnable. */
+.kenvevan .hero-profiles{gap:64px;margin-top:42px;padding-bottom:8px}
+.kenvevan .hero-profile{align-items:center;text-align:center;min-width:0}
+.kenvevan .hero-profile+.hero-profile{border:0;padding:0}
+.kenvevan .hero-profile .speech-bubble{position:relative;isolation:isolate;display:flex;align-items:center;justify-content:center;max-width:100%;width:380px;min-height:188px;margin:0 0 42px;padding:34px 46px;border:3px solid #0e2a47;border-radius:49% 51% 47% 53% / 49% 46% 54% 51%;background:#fff;box-shadow:5px 7px 0 rgba(200,160,70,.24);font-size:clamp(1.45rem,2.4vw,2rem);line-height:1.2;color:#0e2a47;transform:rotate(-2deg)}
+.kenvevan .hero-profile:nth-child(2) .speech-bubble{border-radius:52% 48% 51% 49% / 47% 51% 49% 53%;transform:rotate(2deg)}
+.kenvevan .speech-bubble::before,.kenvevan .speech-bubble::after{content:"";position:absolute;display:block;clip-path:polygon(25% 0,100% 0,0 100%);left:27px;bottom:-24px;width:50px;height:40px;background:#0e2a47}
+.kenvevan .speech-bubble::after{left:31px;bottom:-17px;width:43px;height:35px;background:#fff}
+.kenvevan .hero-profile:nth-child(2) .speech-bubble::before{left:auto;right:27px;transform:scaleX(-1)}
+.kenvevan .hero-profile:nth-child(2) .speech-bubble::after{left:auto;right:31px;transform:scaleX(-1)}
+.kenvevan .hero-profile p{max-width:510px;text-align:left;margin-bottom:22px}
+@media(max-width:720px){.kenvevan .hero-profiles{gap:42px}.kenvevan .hero-profile+.hero-profile{border:0;padding:0}.kenvevan .hero-profile .speech-bubble{width:310px;min-height:160px;padding:28px 40px;margin-bottom:38px;font-size:1.6rem}}
+
+/* Palette Domus : bleu profond, doré et jaune doux. */
+.kenvevan .hero-profiles{gap:36px}
+.kenvevan .hero-profile .speech-bubble{background:#fff1c9;border-color:#0e2a47;box-shadow:5px 7px 0 rgba(200,160,70,.24);transform:none;font-size:clamp(1.45rem,2.4vw,2rem)}
+.kenvevan .hero-profile:nth-child(2) .speech-bubble{transform:none}
+.kenvevan .speech-bubble::after{background:#fff1c9}
+.kenvevan .profile-panel{display:flex;flex-direction:column;align-items:center;flex:1;width:100%;padding:28px 30px;background:linear-gradient(145deg,#0e2a47,#122f54);border:1px solid #264a70;border-radius:24px;box-shadow:0 12px 28px rgba(11,31,54,.12);color:#f5f8fc}
+.kenvevan .profile-panel p{max-width:none;flex:1;margin:0 0 24px;color:#f5f8fc;line-height:1.8;text-align:left}
+.kenvevan .profile-panel .btn{color:#0e2a47;box-shadow:0 3px 8px rgba(0,0,0,.12)}
+@media(max-width:720px){.kenvevan .hero-profiles{gap:38px}.kenvevan .profile-panel{padding:24px 22px;border-radius:20px}}
+
+/* Personnages de bande dessinée : chaque bulle prend la voix de son lecteur. */
+.kenvevan .profile-dialogue{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);align-items:center;width:100%;gap:16px;margin-bottom:26px;min-height:220px}
+.kenvevan .hero-profile:nth-child(2) .profile-dialogue{grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr)}
+.kenvevan .profile-character{display:block;width:100%;aspect-ratio:1;background-image:url('../assets/kenvevan-portraits-sobres.webp');background-repeat:no-repeat;background-size:200% 100%;background-position:left center;align-self:end}
+.kenvevan .character-senior{background-position:right center}
+.kenvevan .hero-profile .speech-bubble{width:100%;max-width:100%;min-height:152px;margin:0;padding:24px 20px;font-size:clamp(1.25rem,2vw,1.65rem);overflow-wrap:normal}
+.kenvevan .speech-bubble::before,.kenvevan .speech-bubble::after{clip-path:polygon(100% 0,100% 100%,0 50%);left:-26px;bottom:auto;top:54%;width:30px;height:26px;transform:none}
+.kenvevan .speech-bubble::after{left:-20px;top:calc(54% + 3px);width:25px;height:20px}
+.kenvevan .hero-profile:nth-child(2) .speech-bubble::before{left:auto;right:-26px;transform:scaleX(-1)}
+.kenvevan .hero-profile:nth-child(2) .speech-bubble::after{left:auto;right:-20px;transform:scaleX(-1)}
+@media(max-width:900px){.kenvevan .hero-profiles{grid-template-columns:1fr;max-width:600px;margin-left:auto;margin-right:auto;gap:38px}.kenvevan .profile-dialogue{min-height:0}.kenvevan .hero-profile .speech-bubble{min-height:155px;font-size:1.55rem}}
+@media(max-width:400px){.kenvevan .profile-dialogue{gap:12px}.kenvevan .hero-profile .speech-bubble{min-height:135px;padding:20px 14px;font-size:1.25rem}}
+
+/* Emblème Domus Kenvevan à côté du nom, lisible sur le bandeau bleu. */
+.kenvevan .brand{gap:12px;min-width:0}
+.kenvevan .brand .kenvevan-brand-logo{display:block;width:64px;height:64px;flex-shrink:0;object-fit:contain;background:#fff;border-radius:12px;padding:4px}
+@media(max-width:420px){.kenvevan .brand{gap:8px}.kenvevan .brand .kenvevan-brand-logo{width:48px;height:48px;border-radius:9px;padding:3px}.kenvevan .brand span{font-size:.9rem;letter-spacing:.3px}.kenvevan .nav{gap:8px}.kenvevan .nav-toggle{flex-shrink:0}}
+
+.kenvevan .profile-dialogue .profile-character{align-self:center}
+
+/* Portraits sobres : présence discrète à côté des bulles. */
+.kenvevan .profile-dialogue .profile-character{width:84%;max-width:170px;justify-self:center;align-self:center}
+
+/* Bulles de dialogue et silhouettes pleines réunies dans chaque parcours. */
+.kenvevan .hero-profiles{gap:32px}
+.kenvevan .hero-profile{background:#fff;border:1px solid #e1e6eb;border-radius:22px;padding:24px 24px 0;overflow:hidden;box-shadow:0 10px 30px rgba(14,42,71,.05)}
+.kenvevan .hero-profile+.hero-profile{padding:24px 24px 0;border:1px solid #e1e6eb}
+.kenvevan .profile-dialogue{grid-template-columns:130px minmax(0,1fr);gap:18px;min-height:150px;margin:0 0 20px;align-items:center}
+.kenvevan .hero-profile:nth-child(2) .profile-dialogue{grid-template-columns:minmax(0,1fr) 130px}
+.kenvevan .profile-dialogue .profile-character{width:130px;height:130px;max-width:none;aspect-ratio:1;background-size:200% 100%;align-self:center;justify-self:center}
+.kenvevan .hero-profile .speech-bubble,.kenvevan .hero-profile:nth-child(2) .speech-bubble{min-height:112px;width:100%;margin:0;padding:22px 24px;border:0;border-radius:24px;background:#fff0c8;box-shadow:none;font-family:Inter,system-ui,-apple-system,Segoe UI,Arial,sans-serif;font-size:clamp(1.15rem,1.8vw,1.45rem);font-weight:700;line-height:1.35;transform:none;text-align:left;justify-content:flex-start}
+.kenvevan .speech-bubble::before,.kenvevan .speech-bubble::after{display:none}
+.kenvevan .hero-profile .speech-bubble::before{display:block;position:absolute;content:"";left:-15px;right:auto;top:56%;bottom:auto;width:20px;height:22px;clip-path:polygon(100% 0,100% 100%,0 60%);background:#fff0c8;transform:none}
+.kenvevan .hero-profile:nth-child(2) .speech-bubble::before{left:auto;right:-15px;transform:scaleX(-1)}
+.kenvevan .profile-panel{width:calc(100% + 48px);margin:0 -24px;border:0;border-radius:0;padding:28px 30px;background:#0e2a47;box-shadow:none}
+.kenvevan .profile-panel p{line-height:1.8}
+@media(max-width:1100px) and (min-width:901px){.kenvevan .profile-dialogue{grid-template-columns:100px minmax(0,1fr);gap:14px}.kenvevan .hero-profile:nth-child(2) .profile-dialogue{grid-template-columns:minmax(0,1fr) 100px}.kenvevan .profile-dialogue .profile-character{width:100px;height:100px}.kenvevan .hero-profile .speech-bubble{padding:20px;font-size:1.15rem}}
+@media(max-width:480px){.kenvevan .hero-profile,.kenvevan .hero-profile+.hero-profile{padding:20px 18px 0;border-radius:18px}.kenvevan .profile-dialogue{grid-template-columns:86px minmax(0,1fr);gap:14px;min-height:120px}.kenvevan .hero-profile:nth-child(2) .profile-dialogue{grid-template-columns:minmax(0,1fr) 86px}.kenvevan .profile-dialogue .profile-character{width:86px;height:86px}.kenvevan .hero-profile .speech-bubble{padding:18px 16px;min-height:102px;font-size:1.1rem;border-radius:20px}.kenvevan .profile-panel{width:calc(100% + 36px);margin:0 -18px;padding:24px 22px}}
+@media(max-width:350px){.kenvevan .profile-dialogue{grid-template-columns:68px minmax(0,1fr);gap:12px}.kenvevan .hero-profile:nth-child(2) .profile-dialogue{grid-template-columns:minmax(0,1fr) 68px}.kenvevan .profile-dialogue .profile-character{width:68px;height:68px}.kenvevan .hero-profile .speech-bubble{font-size:1rem;padding:16px 12px}}
+
+/* Une bulle BD par personne, une présentation ouverte et chaleureuse. */
+.kenvevan .hero{background:linear-gradient(180deg,#fffdf8 0%,#fff8e9 100%);padding-top:48px}
+.kenvevan .hero .gold-wave{display:none}
+.kenvevan .hero-copy > h1{color:#0e2a47}
+.kenvevan .hero-profiles{gap:64px;margin-top:40px}
+.kenvevan .hero-profile,.kenvevan .hero-profile+.hero-profile{background:transparent;border:0;border-radius:0;padding:0;box-shadow:none;overflow:visible}
+.kenvevan .profile-dialogue{grid-template-columns:125px minmax(0,1fr);gap:22px;min-height:180px;margin-bottom:20px}
+.kenvevan .hero-profile:nth-child(2) .profile-dialogue{grid-template-columns:minmax(0,1fr) 125px}
+.kenvevan .profile-dialogue .profile-character{width:125px;height:125px;max-width:none;transform:rotate(-3deg)}
+.kenvevan .profile-dialogue .character-senior{transform:rotate(3deg)}
+.kenvevan .hero-profile .speech-bubble,.kenvevan .hero-profile:nth-child(2) .speech-bubble{position:relative;min-height:170px;margin:0;padding:30px 32px;border:2px solid #0e2a47;border-radius:49% 51% 47% 53% / 49% 46% 54% 51%;background:#ffe9a8;box-shadow:4px 6px 0 #e8c66c;font-family:Inter,system-ui,-apple-system,Segoe UI,Arial,sans-serif;font-size:clamp(1.25rem,1.9vw,1.65rem);font-weight:750;line-height:1.3;text-align:center;justify-content:center;transform:rotate(-3deg)}
+.kenvevan .hero-profile:nth-child(2) .speech-bubble{border-radius:52% 48% 51% 49% / 47% 51% 49% 53%;transform:rotate(3deg)}
+.kenvevan .hero-profile .speech-bubble::before,.kenvevan .hero-profile .speech-bubble::after{display:block;position:absolute;content:"";left:-23px;right:auto;top:58%;bottom:auto;width:30px;height:30px;clip-path:polygon(100% 0,100% 100%,0 75%);background:#0e2a47;transform:none}
+.kenvevan .hero-profile .speech-bubble::after{left:-18px;top:calc(58% + 3px);width:26px;height:24px;background:#ffe9a8}
+.kenvevan .hero-profile:nth-child(2) .speech-bubble::before{left:auto;right:-23px;transform:scaleX(-1)}
+.kenvevan .hero-profile:nth-child(2) .speech-bubble::after{left:auto;right:-18px;transform:scaleX(-1)}
+.kenvevan .profile-panel{width:100%;margin:0;padding:20px 10px 12px;border:0;border-radius:0;background:transparent;box-shadow:none;color:#0e2a47}
+.kenvevan .profile-panel p{color:#263d51;line-height:1.85;font-size:1rem}
+.kenvevan .profile-panel .btn{min-width:150px;box-shadow:0 4px 0 #b18b36;border:1px solid #bf983f}
+@media(max-width:1100px) and (min-width:901px){.kenvevan .hero-profiles{gap:40px}.kenvevan .profile-dialogue{grid-template-columns:95px minmax(0,1fr);gap:18px}.kenvevan .hero-profile:nth-child(2) .profile-dialogue{grid-template-columns:minmax(0,1fr) 95px}.kenvevan .profile-dialogue .profile-character{width:95px;height:95px}.kenvevan .hero-profile .speech-bubble{font-size:1.2rem;padding:26px 22px;min-height:150px}}
+@media(max-width:900px){.kenvevan .hero-profiles{gap:46px}.kenvevan .profile-panel{padding:18px 4px 8px}}
+@media(max-width:480px){.kenvevan .hero-profile,.kenvevan .hero-profile+.hero-profile{padding:0;border:0}.kenvevan .profile-dialogue{grid-template-columns:86px minmax(0,1fr);gap:20px;min-height:150px}.kenvevan .hero-profile:nth-child(2) .profile-dialogue{grid-template-columns:minmax(0,1fr) 86px}.kenvevan .profile-dialogue .profile-character{width:86px;height:86px}.kenvevan .hero-profile .speech-bubble,.kenvevan .hero-profile:nth-child(2) .speech-bubble{min-height:142px;font-size:1.15rem;padding:25px 20px}.kenvevan .hero{padding-top:36px}}
+@media(max-width:350px){.kenvevan .profile-dialogue{grid-template-columns:65px minmax(0,1fr);gap:18px}.kenvevan .hero-profile:nth-child(2) .profile-dialogue{grid-template-columns:minmax(0,1fr) 65px}.kenvevan .profile-dialogue .profile-character{width:65px;height:65px}.kenvevan .hero-profile .speech-bubble{font-size:1.05rem;padding:24px 16px}}
+
+/* Doré Domus et bulles BD plus expressives. */
+.kenvevan .hero-profile .speech-bubble,.kenvevan .hero-profile:nth-child(2) .speech-bubble{background:linear-gradient(135deg,#e1c17a 0%,#cca64f 48%,#bd9038 100%);border:2.5px solid #0e2a47;border-radius:43% 57% 46% 54% / 54% 43% 57% 46%;box-shadow:6px 7px 0 #0e2a47;transform:rotate(-5deg);color:#0e2a47;padding:32px 28px}
+.kenvevan .hero-profile:nth-child(2) .speech-bubble{border-radius:55% 45% 54% 46% / 44% 56% 44% 56%;transform:rotate(4deg)}
+.kenvevan .hero-profile .speech-bubble::before{left:-27px;top:57%;width:35px;height:34px;clip-path:polygon(100% 0,100% 100%,0 95%);background:#0e2a47}
+.kenvevan .hero-profile .speech-bubble::after{left:-20px;top:calc(57% + 4px);width:29px;height:26px;clip-path:polygon(100% 0,100% 100%,0 95%);background:#d6b468}
+.kenvevan .hero-profile:nth-child(2) .speech-bubble::before{left:auto;right:-27px}
+.kenvevan .hero-profile:nth-child(2) .speech-bubble::after{left:auto;right:-20px;background:#c49b44}
+.kenvevan .profile-dialogue{position:relative}
+.kenvevan .profile-dialogue::after{content:"";position:absolute;pointer-events:none;right:4px;top:-7px;width:28px;height:24px;background:linear-gradient(60deg,transparent 43%,#c8a046 44% 55%,transparent 56%) 0 0/12px 19px no-repeat,linear-gradient(115deg,transparent 43%,#c8a046 44% 55%,transparent 56%) 14px 5px/12px 19px no-repeat;transform:rotate(14deg)}
+.kenvevan .hero-profile:nth-child(2) .profile-dialogue::after{left:4px;right:auto;transform:scaleX(-1) rotate(14deg)}
+@media(max-width:480px){.kenvevan .hero-profile .speech-bubble,.kenvevan .hero-profile:nth-child(2) .speech-bubble{padding:27px 20px;box-shadow:4px 5px 0 #0e2a47}.kenvevan .profile-dialogue::after{top:-5px}}
+
+/* Dégradé doré identique aux boutons et tableaux Domus Premium. */
+.kenvevan .hero-profile .speech-bubble,.kenvevan .hero-profile:nth-child(2) .speech-bubble{background:linear-gradient(90deg,var(--gold-2),var(--gold))}
+.kenvevan .hero-profile .speech-bubble::after{background:var(--gold-2)}
+.kenvevan .hero-profile:nth-child(2) .speech-bubble::after{background:var(--gold)}
+
+/* Une seule forme vectorielle : la pointe et le contour sont continus. */
+.kenvevan .hero-profile .speech-bubble,.kenvevan .hero-profile:nth-child(2) .speech-bubble{display:flex;align-items:center;justify-content:center;height:190px;min-height:190px;padding:28px 42px;border:0;border-radius:0;box-shadow:none;background:transparent url('../assets/bulle-bd-jeune.svg') center/100% 100% no-repeat;transform:none;font-size:clamp(1.3rem,2vw,1.7rem);line-height:1.3;font-weight:750;text-align:center;isolation:auto}
+.kenvevan .hero-profile:nth-child(2) .speech-bubble{background-image:url('../assets/bulle-bd-senior.svg')}
+.kenvevan .speech-bubble span{display:block;position:relative}
+.kenvevan .hero-profile .speech-bubble::before,.kenvevan .hero-profile .speech-bubble::after,.kenvevan .hero-profile:nth-child(2) .speech-bubble::before,.kenvevan .hero-profile:nth-child(2) .speech-bubble::after,.kenvevan .profile-dialogue::after{display:none;content:none}
+.kenvevan .profile-dialogue{min-height:190px;gap:12px}
+.kenvevan .profile-dialogue .profile-character,.kenvevan .profile-dialogue .character-senior{transform:none}
+@media(max-width:1100px) and (min-width:901px){.kenvevan .hero-profile .speech-bubble,.kenvevan .hero-profile:nth-child(2) .speech-bubble{height:170px;min-height:170px;padding:24px 30px;font-size:1.3rem}}
+@media(max-width:480px){.kenvevan .hero-profile .speech-bubble,.kenvevan .hero-profile:nth-child(2) .speech-bubble{height:160px;min-height:160px;padding:25px 24px;font-size:1.25rem}.kenvevan .profile-dialogue{min-height:160px;gap:8px}}
+@media(max-width:350px){.kenvevan .hero-profile .speech-bubble,.kenvevan .hero-profile:nth-child(2) .speech-bubble{height:146px;min-height:146px;padding:22px;font-size:1.1rem}}
+
+/* Deux parcours sans portraits, bulles centrées au-dessus du texte. */
+.kenvevan .hero-profiles .profile-dialogue{display:flex;align-items:center;justify-content:center;min-height:190px;width:100%;margin-bottom:20px;gap:0}
+.kenvevan .hero-profile .speech-bubble{width:100%;max-width:360px;flex-shrink:1}
+@media(max-width:480px){.kenvevan .hero-profiles .profile-dialogue{min-height:160px}}
+
+/* Bulles de pensée : nuage doré accompagné de deux petits ronds. */
+.kenvevan .hero-profiles .profile-dialogue{min-height:224px;margin-bottom:12px}
+.kenvevan .hero-profile .speech-bubble,.kenvevan .hero-profile:nth-child(2) .speech-bubble{width:100%;max-width:360px;height:224px;min-height:224px;background:transparent url('../assets/bulle-pensee-jeune.svg') center/100% 100% no-repeat;border:0;box-shadow:none;padding:34px 46px 76px;transform:none}
+.kenvevan .hero-profile:nth-child(2) .speech-bubble{background-image:url('../assets/bulle-pensee-senior.svg')}
+@media(max-width:480px){.kenvevan .hero-profiles .profile-dialogue{min-height:210px}.kenvevan .hero-profile .speech-bubble,.kenvevan .hero-profile:nth-child(2) .speech-bubble{height:210px;min-height:210px;padding:32px 38px 70px;font-size:1.3rem}}
+@media(max-width:350px){.kenvevan .hero-profile .speech-bubble,.kenvevan .hero-profile:nth-child(2) .speech-bubble{font-size:1.15rem;padding-left:34px;padding-right:34px}}
+
+/* Pensées arrondies, suivies de trois petites bulles. */
+.kenvevan .hero-profile .speech-bubble{background-image:url('../assets/bulle-pensee-ronde-jeune.svg')}
+.kenvevan .hero-profile:nth-child(2) .speech-bubble{background-image:url('../assets/bulle-pensee-ronde-senior.svg')}
+
+/* Retour aux nuages de pensée, avec trois petits ronds. */
+.kenvevan .hero-profile .speech-bubble{background-image:url('../assets/bulle-pensee-nuage-jeune.svg')}
+.kenvevan .hero-profile:nth-child(2) .speech-bubble{background-image:url('../assets/bulle-pensee-nuage-senior.svg')}
+
+/* Fond blanc, boutons Contact blancs et volume discret sur les nuages. */
+body.kenvevan,.kenvevan .hero{background:#fff}
+.kenvevan .hero-profile .speech-bubble,.kenvevan .hero-profile:nth-child(2) .speech-bubble{filter:drop-shadow(0 8px 7px rgba(14,42,71,.18))}
+.kenvevan .profile-panel .btn,.kenvevan .profile-panel .btn-gold,.kenvevan .nav-links .btn-gold{color:#fff}
+.kenvevan .brand .kenvevan-brand-logo{width:80px;height:80px;padding:3px;border-radius:8px}
+@media(max-width:420px){.kenvevan .brand .kenvevan-brand-logo{width:56px;height:56px;padding:2px}.kenvevan .brand span{font-size:.85rem}}
+
+/* Nuages au relief doux et titre du bandeau en casse naturelle. */
+.kenvevan .brand span{text-transform:none}
+.kenvevan .hero-profile .speech-bubble,.kenvevan .hero-profile:nth-child(2) .speech-bubble{filter:drop-shadow(0 10px 12px rgba(120,91,36,.16));background-image:url('../assets/bulle-pensee-moelleuse-jeune.svg')}
+.kenvevan .hero-profile:nth-child(2) .speech-bubble{background-image:url('../assets/bulle-pensee-moelleuse-senior.svg')}
+
+/* Alternance demandée : concept bleu et profils sur blanc. */
+.kenvevan #concept{background:#0e2a47;color:#fff}
+.kenvevan #concept h2,.kenvevan #concept p{color:#fff}
+.kenvevan #pour-qui{background:#fff;color:#111}
+.kenvevan #pour-qui h2,.kenvevan #pour-qui h3,.kenvevan #pour-qui p,.kenvevan #pour-qui li,.kenvevan #pour-qui strong{color:#111}
+.kenvevan #pour-qui .card{background:#fff;color:#111}
+
+/* Une séparation légère avec l’accueil, sans grand aplat bleu. */
+.kenvevan #concept{background:#f4f6f8;color:#263d51;border-top:5px solid #0e2a47;border-bottom:1px solid #e1e6eb}
+.kenvevan #concept h2{color:#0e2a47}
+.kenvevan #concept h2::after{content:"";display:block;width:60px;height:3px;margin-top:18px;background:var(--gold);border-radius:2px}
+.kenvevan #concept p{color:#263d51}
+
+/* Cadres sans gras et sous-rubriques de l’accompagnement. */
+.kenvevan #pour-qui .card,.kenvevan #pour-qui .card h3,.kenvevan #pour-qui .card .btn,.kenvevan #pour-qui .card strong{font-weight:400}
+.kenvevan #accompagnement .step{min-width:0}
+.kenvevan #accompagnement .step-support{margin:18px 0 0;padding:14px 0 0;border-radius:0;border-top:1px solid #e2d5b6;background:transparent;box-shadow:none}
+.kenvevan #accompagnement .step-support summary{font-size:.92rem;line-height:1.45;color:#0e2a47;cursor:pointer}
+.kenvevan #accompagnement .step-support ul{padding-left:18px;margin:14px 0 0;font-size:.92rem;line-height:1.7}
+.kenvevan #accompagnement .step-support li+li{margin-top:9px}
+.kenvevan #accompagnement .step-support p{font-size:.92rem;line-height:1.7;margin-top:14px}
+
+/* Bandeau vide reprenant la couleur et la hauteur de l’en-tête. */
+.kenvevan .kenvevan-section-band{width:100%;height:116px;background:var(--navy);box-shadow:0 1px 4px rgba(0,0,0,.2)}
+.kenvevan #concept{border-top:0}
+@media(max-width:420px){.kenvevan .kenvevan-section-band{height:92px}}
+
+/* Titre du concept placé dans le bandeau bleu. */
+.kenvevan #concept .kenvevan-section-band{display:flex;align-items:center;height:auto;min-height:116px;padding:24px 0}
+.kenvevan #concept .kenvevan-section-band .container{width:100%}
+.kenvevan #concept .kenvevan-section-band h2{margin:0;color:#fff;line-height:1.4}
+.kenvevan #concept .kenvevan-section-band h2::after{display:none}
+@media(max-width:420px){.kenvevan #concept .kenvevan-section-band{min-height:92px;padding:22px 0}}
+
+/* Contribution solidaire : tableau bleu et doré dans l’esprit Domus. */
+.kenvevan #budget{background:var(--navy);color:#fff}
+.kenvevan #budget .solidarity-pricing{max-width:1000px;margin:0 auto;padding:30px;background:#0f233e;border:1px solid rgba(231,199,119,.14);border-radius:14px;box-shadow:0 12px 30px rgba(0,0,0,.08)}
+.kenvevan #budget h2{color:#fff;margin:0 0 14px}
+.kenvevan #budget p{color:#fff}
+.kenvevan #budget .pricing-intro{margin:0 0 22px;line-height:1.7}
+.kenvevan #budget .solidarity-table{width:100%;border-collapse:collapse;table-layout:fixed;color:#fff;font-size:.95rem;line-height:1.5}
+.kenvevan #budget .solidarity-table caption{text-align:left;color:#e3eaf1;font-size:.85rem;padding:0 0 12px}
+.kenvevan #budget .solidarity-table th,.kenvevan #budget .solidarity-table td{padding:18px 14px;text-align:center;vertical-align:middle;border:1px solid rgba(255,255,255,.1);overflow-wrap:break-word}
+.kenvevan #budget .solidarity-table thead{background:linear-gradient(90deg,var(--gold-2),var(--gold));color:var(--ink)}
+.kenvevan #budget .solidarity-table thead th{font-weight:700}
+.kenvevan #budget .solidarity-table thead span{font-size:.85em;font-weight:400;display:inline-block;margin-top:5px}
+.kenvevan #budget .solidarity-table tbody tr{background:var(--navy)}
+.kenvevan #budget .solidarity-table tbody tr:nth-child(even){background:var(--navy-2)}
+.kenvevan #budget .solidarity-table tbody th{font-weight:400}
+.kenvevan #budget .solidarity-table td{font-weight:600}
+.kenvevan #budget .contribution-note{font-size:.83rem;line-height:1.7;margin:18px 0 0;color:#e3eaf1}
+.kenvevan #budget .contribution-scope{font-size:.95rem;line-height:1.8;margin:22px 0 0}
+.kenvevan #budget .contribution-context{font-size:.85rem;line-height:1.7;margin:12px 0 0;color:#e3eaf1}
+.kenvevan #budget .contribution-legal{max-width:940px;margin:26px auto 0;padding-left:18px;border-left:3px solid var(--gold);font-size:.9rem;line-height:1.8;color:#fff}
+@media(max-width:600px){.kenvevan #budget .solidarity-pricing{padding:22px 12px}.kenvevan #budget .solidarity-table{font-size:.8rem}.kenvevan #budget .solidarity-table th,.kenvevan #budget .solidarity-table td{padding:14px 6px}.kenvevan #budget .solidarity-table thead span{font-size:.9em}.kenvevan #budget .contribution-legal{padding-left:12px}}
+
+/* Accompagnement : palette du tableau Contribution solidaire. */
+.kenvevan #accompagnement .step{background:var(--navy);color:#fff;border:1px solid rgba(231,199,119,.18);box-shadow:0 12px 26px rgba(14,42,71,.14)}
+.kenvevan #accompagnement .step:nth-child(even){background:var(--navy-2)}
+.kenvevan #accompagnement .step h3,.kenvevan #accompagnement .step p,.kenvevan #accompagnement .step li{color:#fff}
+.kenvevan #accompagnement .step .step-num{background:linear-gradient(90deg,var(--gold-2),var(--gold));color:var(--ink)}
+.kenvevan #accompagnement .step-support{border-top-color:rgba(231,199,119,.65)}
+.kenvevan #accompagnement .step-support summary{color:var(--gold-2)}
+.kenvevan #accompagnement .step-support summary::marker,.kenvevan #accompagnement .step-support li::marker{color:var(--gold-2)}
+
+/* Fond blanc autour du tableau, dont la présentation est conservée. */
+.kenvevan #budget{background:#fff;color:var(--ink)}
+.kenvevan #budget .contribution-legal{color:var(--ink)}
+
+/* Toute la partie Notre concept en bleu marine, texte blanc. */
+.kenvevan #concept,.kenvevan #concept > .section{background:var(--navy);color:#fff;border-bottom:0}
+.kenvevan #concept h2,.kenvevan #concept p{color:#fff}
+.kenvevan #concept .kenvevan-section-band{background:var(--navy);box-shadow:none}
+
+/* Pour qui : deux cadres bleus sur une section blanche. */
+.kenvevan #pour-qui{background:#fff;color:#111}
+.kenvevan #pour-qui .card{background:var(--navy);color:#fff;border:1px solid rgba(231,199,119,.18);box-shadow:0 12px 26px rgba(14,42,71,.14)}
+.kenvevan #pour-qui .card h3,.kenvevan #pour-qui .card p,.kenvevan #pour-qui .card li,.kenvevan #pour-qui .card strong{color:#fff}
+.kenvevan #pour-qui .card li::marker{color:var(--gold-2)}
+.kenvevan #pour-qui .card .btn-gold{background:linear-gradient(90deg,var(--gold-2),var(--gold));color:var(--ink)}
+
+/* Concept compact : titre placé directement au-dessus des paragraphes. */
+.kenvevan #concept > .section{padding:36px 0}
+.kenvevan #concept #concept-title{margin:0 0 20px;line-height:1.4;color:#fff}
+.kenvevan #concept #concept-title::after{display:none}
+.kenvevan #concept .wide-copy > p:first-of-type{margin-top:0}
+.kenvevan #concept .wide-copy > p:last-child{margin-bottom:0}
+@media(max-width:720px){.kenvevan #concept > .section{padding:28px 0}.kenvevan #concept #concept-title{margin-bottom:16px}}
+
+/* Notre concept : encadré doré et écriture bleue sur bandeau blanc. */
+.kenvevan #concept,.kenvevan #concept > .section{background:#fff;color:var(--navy)}
+.kenvevan #concept .wide-copy{background:linear-gradient(110deg,var(--gold-2),var(--gold));border:1px solid var(--gold);border-radius:16px;padding:30px 34px;box-shadow:0 10px 24px rgba(14,42,71,.1)}
+.kenvevan #concept #concept-title,.kenvevan #concept h2,.kenvevan #concept p{color:var(--navy)}
+@media(max-width:720px){.kenvevan #concept .wide-copy{width:calc(100% - 40px);padding:24px 22px}}
+
+/* Travaux : réalisations à gauche, contact à droite sous le texte. */
+.kenvevan #reparations .repair-actions{display:flex;justify-content:space-between;align-items:center;gap:18px;margin-top:26px;flex-wrap:wrap}
+.kenvevan #reparations .repair-actions .btn{max-width:100%;text-align:center}
+@media(max-width:600px){.kenvevan #reparations .repair-actions{flex-direction:column;align-items:stretch;gap:14px}.kenvevan #reparations .repair-actions .btn{width:100%;box-sizing:border-box}}
+
+/* À propos : encadré doré avant les questions. */
+.kenvevan #a-propos{background:#fff}
+.kenvevan #a-propos .about-card{max-width:1000px;margin:0 auto;padding:30px 34px;border:1px solid var(--gold);border-radius:16px;background:linear-gradient(110deg,var(--gold-2),var(--gold));color:var(--navy);box-shadow:0 10px 24px rgba(14,42,71,.1)}
+.kenvevan #a-propos h2,.kenvevan #a-propos p{color:var(--navy)}
+.kenvevan #a-propos h2{margin-top:0;margin-bottom:20px}
+.kenvevan #a-propos p{line-height:1.8}
+.kenvevan #a-propos p:last-child{margin-bottom:0}
+@media(max-width:720px){.kenvevan #a-propos .about-card{padding:24px 22px}}
+
+/* Petit logo et nom de l’association dans le pied de page. */
+.kenvevan .site-footer .kenvevan-footer-brand{display:inline-flex;align-items:center;gap:12px;max-width:100%;text-decoration:none;color:#fff}
+.kenvevan .site-footer .kenvevan-footer-brand img{display:block;width:36px;height:36px;flex-shrink:0;object-fit:contain;background:#fff;border-radius:4px}
+.kenvevan .site-footer .kenvevan-footer-brand .brand-name{color:#fff;font-size:1.1rem;line-height:1.3;text-transform:none}
+
+/* Boutons Contact des deux parcours d’accueil en bleu marine. */
+.kenvevan .hero-profiles .profile-panel .btn-gold{background:var(--navy);color:#fff;border:1px solid var(--navy);box-shadow:0 4px 0 #091e33}
+.kenvevan .hero-profiles .profile-panel .btn-gold:hover{background:var(--navy-2);border-color:var(--navy-2);color:#fff}
+
+.kenvevan #a-propos .about-signature{margin-top:24px;text-align:right;font-style:italic;font-weight:600;color:var(--navy)}
+
+/* Informations logement social et accès aux acteurs professionnels. */
+.kenvevan #pour-qui .social-housing{margin-top:28px;padding:26px 30px;background:#f4f6f8;border:1px solid #e1e6eb;border-left:4px solid var(--gold);border-radius:14px}
+.kenvevan #pour-qui .social-housing h3{margin-top:0;color:var(--navy)}
+.kenvevan #pour-qui .social-housing p{color:var(--ink);line-height:1.8}
+.kenvevan #pour-qui .social-housing p:last-child{margin-bottom:0}
+.kenvevan #partenaires{background:#fff}
+.kenvevan #partenaires .partners-card{max-width:1000px;margin:0 auto;padding:30px 34px;border-radius:16px;background:var(--navy);color:#fff;border:1px solid rgba(231,199,119,.3);box-shadow:0 10px 24px rgba(14,42,71,.1)}
+.kenvevan #partenaires h2,.kenvevan #partenaires h3,.kenvevan #partenaires p{color:#fff}
+.kenvevan #partenaires h2{margin-top:0;margin-bottom:12px}
+.kenvevan #partenaires .partners-eyebrow{color:var(--gold-2);margin:0 0 24px}
+.kenvevan #partenaires p{line-height:1.8}
+.kenvevan #partenaires .btn{margin-top:12px}
+.kenvevan #contact .professional-contact{margin-top:36px;padding-top:28px;border-top:1px solid rgba(231,199,119,.5)}
+.kenvevan #contact .professional-contact h3,.kenvevan #contact .professional-contact p{color:#fff}
+.kenvevan #contact .professional-contact a:not(.btn){color:var(--gold-2);overflow-wrap:anywhere}
+.kenvevan #reparations .structures-transparency{margin-top:24px;border:1px solid #e2d5b6;background:#f4f6f8;box-shadow:none}
+.kenvevan #reparations .structures-transparency li{margin-top:10px;line-height:1.7}
+.kenvevan .hero-profile .speech-bubble span{max-width:260px}
+@media(max-width:480px){.kenvevan .hero-profile:nth-child(2) .speech-bubble{font-size:1.14rem}.kenvevan #pour-qui .social-housing,.kenvevan #partenaires .partners-card{padding:24px 22px}}
+
+/* Version de préparation : accompagnement, paiement et pages d’information. */
+.kenvevan .support-included{margin:24px 0 0;color:var(--navy);line-height:1.7}
+.kenvevan #budget .draft-pricing{color:var(--gold-2);font-size:.86rem;line-height:1.6;margin:0 0 20px}
+.kenvevan #budget .payment-terms{background:transparent;color:#fff;box-shadow:none;padding:18px 0;border-radius:0;border-top:1px solid rgba(231,199,119,.4);border-bottom:1px solid rgba(231,199,119,.4)}
+.kenvevan #budget .payment-terms summary{color:var(--gold-2)}
+.kenvevan #budget .payment-terms li{color:#fff;line-height:1.7;margin-top:12px}
+.kenvevan #faq a{color:var(--navy);text-decoration:underline;text-underline-offset:3px}
+.kenvevan #contact .contact-practical{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:24px}
+.kenvevan #contact .contact-practical h3{color:#fff;margin-bottom:8px}
+.kenvevan #contact .phone-pending{overflow-wrap:anywhere;font-size:.9rem}
+.kenvevan #contact .contact-privacy{background:rgba(255,255,255,.06);color:#fff;border:1px solid rgba(231,199,119,.35);box-shadow:none;margin:22px 0}
+.kenvevan #contact .contact-privacy summary{color:var(--gold-2)}
+.kenvevan #contact .contact-privacy p{color:#fff;font-size:.9rem;line-height:1.7}
+.kenvevan #contact .contact-privacy a{color:var(--gold-2)}
+.kenvevan.legal-page{background:#fff}
+.kenvevan .legal-copy{max-width:900px;color:var(--ink)}
+.kenvevan .legal-copy h1{font-size:clamp(1.7rem,4vw,2.4rem);line-height:1.3;color:var(--navy)}
+.kenvevan .legal-copy h2{color:var(--navy);margin-top:30px}
+.kenvevan .legal-copy p,.kenvevan .legal-copy li,.kenvevan .legal-copy dd{line-height:1.8;overflow-wrap:anywhere}
+.kenvevan .legal-copy dt{font-weight:700;margin-top:16px}
+.kenvevan .legal-copy dd{margin-left:0}
+.kenvevan .legal-copy a{color:var(--navy);text-decoration:underline}
+.kenvevan .legal-draft{padding:14px 18px;background:#f4f6f8;border-left:3px solid var(--gold)}
+.kenvevan .foot-links a{overflow-wrap:anywhere}
+@media(max-width:720px){.kenvevan #contact .contact-practical{grid-template-columns:1fr;gap:4px}.kenvevan.legal-page .nav{flex-wrap:wrap;gap:12px}}

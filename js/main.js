@@ -4,7 +4,6 @@ document.addEventListener("DOMContentLoaded", () => {
   if (y) y.textContent = new Date().getFullYear();
 });
 
-// Formspree AJAX submit
 // Menu burger (responsive)
 document.addEventListener("DOMContentLoaded", () => {
   const toggle = document.querySelector(".nav-toggle");
@@ -27,44 +26,17 @@ document.addEventListener("DOMContentLoaded", () => {
 });
 
 
-function handleSubmit(event) {
-  event.preventDefault();
-  const form = event.target;
-  const formMsg = document.getElementById('formMsg');
-  formMsg.textContent = "⏳ Envoi en cours...";
-  formMsg.style.color = "#c8a046"; // doré
-
-  fetch(form.action, {
-    method: form.method,
-    body: new FormData(form),
-    headers: { 'Accept': 'application/json' }
-  }).then(response => {
-    if (response.ok) {
-      formMsg.textContent = "✅ Merci, votre message a bien été envoyé !";
-      formMsg.style.color = "green";
-      form.reset();
-    } else {
-      response.json().then(data => {
-        formMsg.textContent = "❌ Une erreur est survenue. Merci de réessayer.";
-        formMsg.style.color = "red";
-      });
-    }
-  }).catch(error => {
-    formMsg.textContent = "❌ Impossible d’envoyer le message (connexion).";
-    formMsg.style.color = "red";
-  });
-  return false;
-}
-
-
 // EmailJS submit handler with redirect to merci.html
 document.addEventListener("DOMContentLoaded", () => {
   const form = document.getElementById('contactForm');
   const msg = document.getElementById('formMsg');
   if (!form) return;
 
+  let sending = false;
+  const submitButton = form.querySelector('button[type="submit"]');
   form.addEventListener('submit', async (e) => {
     e.preventDefault();
+    if (sending || !form.reportValidity()) return;
     if (msg) { msg.textContent = "Envoi en cours…"; msg.style.color = "#bcd0ea"; }
 
     // honeypot
@@ -89,12 +61,17 @@ document.addEventListener("DOMContentLoaded", () => {
       site:      window.location.hostname
     };
 
+    sending = true;
+    if (submitButton) submitButton.disabled = true;
     try {
       await emailjs.send("service_4358zpr", "template_5mfkcwg", payload);
       window.location.href = "merci.html";
     } catch (err) {
-      if (msg) { msg.textContent = "❌ Impossible d’envoyer le message. Vérifiez votre configuration EmailJS."; msg.style.color = "#ffb4b4"; }
+      if (msg) { msg.textContent = "Impossible d’envoyer le message. Réessayez ou écrivez directement à contact@domuspremium.fr."; msg.style.color = "#ffb4b4"; }
       console.error("EmailJS error:", err);
+    } finally {
+      sending = false;
+      if (submitButton) submitButton.disabled = false;
     }
   });
 });
