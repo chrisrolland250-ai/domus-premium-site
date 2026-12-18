@@ -1,9 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="https://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://www.domuspremium.fr/</loc></url>
-  <url><loc>https://www.domuspremium.fr/index.html</loc></url>
   <url><loc>https://www.domuspremium.fr/atelier-domus.html</loc></url>
+  <url><loc>https://www.domuspremium.fr/bricolage-petits-travaux.html</loc></url>
+  <url><loc>https://www.domuspremium.fr/montage-pose.html</loc></url>
+  <url><loc>https://www.domuspremium.fr/sav-finitions.html</loc></url>
+  <url><loc>https://www.domuspremium.fr/realisations.html</loc></url>
+  <url><loc>https://www.domuspremium.fr/apropos.html</loc></url>
+  <url><loc>https://www.domuspremium.fr/faq.html</loc></url>
+  <url><loc>https://www.domuspremium.fr/tarifs.html</loc></url>
   <url><loc>https://www.domuspremium.fr/mentions.html</loc></url>
   <url><loc>https://www.domuspremium.fr/confidentialite.html</loc></url>
-  <url><loc>https://www.domuspremium.fr/merci.html</loc></url>
+  <url><loc>https://www.domuspremium.fr/domus-kenvevan.html</loc></url>
 </urlset>

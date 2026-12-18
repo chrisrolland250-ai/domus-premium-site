@@ -216,3 +216,23 @@ summary:focus-visible{outline:2px solid currentColor;outline-offset:2px}
 #tarifs .quote-bottom p{color:#cfe0f6;line-height:1.5;margin:6px 0 0}
 #tarifs .quote-bottom .btn-gold{color:#0b1f36;flex-shrink:0;text-align:center}
 @media(max-width:767px){#tarifs .quote-grid{grid-template-columns:1fr;gap:12px}#tarifs .quote-option{padding:18px 20px}#tarifs .quote-bottom{align-items:stretch;flex-direction:column;gap:16px}#tarifs .quote-bottom .btn-gold{width:100%;box-sizing:border-box}}
+
+
+/* Final responsive navigation and contact refinements */
+.contact-form input[type="checkbox"]{width:auto;min-width:16px;height:16px;padding:0;vertical-align:middle;accent-color:#c8a046;margin:0 6px 0 0}
+@media(min-width:1201px){
+ body:not(.kenvevan) .site-header .nav:has(.nav-toggle) .nav-links{gap:clamp(10px,1.1vw,18px)}
+ body:not(.kenvevan) .site-header .nav:has(.nav-toggle) .nav-links a{white-space:nowrap;font-size:clamp(.85rem,1.13vw,1rem)}
+}
+@media(max-width:1200px){
+ body:not(.kenvevan) .site-header .nav:has(.nav-toggle){position:relative;padding-left:16px;padding-right:16px}
+ body:not(.kenvevan) .site-header .nav:has(.nav-toggle) .nav-toggle{display:block;flex-shrink:0}
+ body:not(.kenvevan) .site-header .nav:has(.nav-toggle) .nav-links{position:absolute;top:100%;left:0;right:0;display:grid;gap:6px;padding:12px 20px;background:var(--navy);max-height:calc(100dvh - 110px);overflow-y:auto;visibility:hidden;opacity:0;pointer-events:none;transform:translateY(-8px)}
+ body:not(.kenvevan) .site-header .nav:has(.nav-toggle) .nav-links.is-open{visibility:visible;opacity:1;pointer-events:auto;transform:none}
+ body:not(.kenvevan) .site-header .nav:has(.nav-toggle) .nav-links a{min-height:44px;display:flex;align-items:center}
+}
+@media(max-width:420px){
+ body:not(.kenvevan) .site-header .nav:has(.nav-toggle) .brand{min-width:0;gap:8px}
+ body:not(.kenvevan) .site-header .nav:has(.nav-toggle) .brand img{height:58px}
+ body:not(.kenvevan) .site-header .nav:has(.nav-toggle) .brand span{font-size:clamp(1rem,5vw,1.25rem);letter-spacing:0}
+}
