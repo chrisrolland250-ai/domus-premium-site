@@ -258,3 +258,16 @@ a,button,input,textarea,select{touch-action:manipulation;}
   .price span{font-size:1.05rem}
   .after{font-size:1rem}
 }
+
+
+/* Tarification sur devis */
+#tarifs .quote-intro{max-width:760px;color:#d4e1f1;line-height:1.65;margin:0 0 25px}
+#tarifs .quote-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+#tarifs .quote-option{background:#0e2747;border:1px solid rgba(212,175,55,.35);border-radius:16px;padding:24px 22px;min-width:0}
+#tarifs .quote-option h3{color:#f3d67b;font-size:1.16rem;line-height:1.35;margin:0 0 12px}
+#tarifs .quote-option p{color:#e8eef6;line-height:1.65;margin:0}
+#tarifs .quote-bottom{display:flex;align-items:center;justify-content:space-between;gap:24px;margin-top:24px;padding-top:22px;border-top:1px solid rgba(255,255,255,.16)}
+#tarifs .quote-bottom strong{color:#fff;font-size:1.05rem}
+#tarifs .quote-bottom p{color:#cfe0f6;line-height:1.5;margin:6px 0 0}
+#tarifs .quote-bottom .btn-gold{color:#0b1f36;flex-shrink:0;text-align:center}
+@media(max-width:767px){#tarifs .quote-grid{grid-template-columns:1fr;gap:12px}#tarifs .quote-option{padding:18px 20px}#tarifs .quote-bottom{align-items:stretch;flex-direction:column;gap:16px}#tarifs .quote-bottom .btn-gold{width:100%;box-sizing:border-box}}
