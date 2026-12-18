@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="https://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://www.domuspremium.fr/</loc></url>
   <url><loc>https://www.domuspremium.fr/atelier-domus.html</loc></url>
   <url><loc>https://www.domuspremium.fr/bricolage-petits-travaux.html</loc></url>
@@ -11,5 +11,4 @@
   <url><loc>https://www.domuspremium.fr/tarifs.html</loc></url>
   <url><loc>https://www.domuspremium.fr/mentions.html</loc></url>
   <url><loc>https://www.domuspremium.fr/confidentialite.html</loc></url>
-  <url><loc>https://www.domuspremium.fr/domus-kenvevan.html</loc></url>
 </urlset>
