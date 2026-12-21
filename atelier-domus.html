@@ -1,277 +1,203 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="fr">
 <head>
-  <meta charset="utf-8"/>
-  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"/>
-  <title>Atelier Domus Premium | Domus Premium</title>
-  <meta name="description" content="Atelier Domus Premium : relooking et seconde vie des meubles anciens. Découvrez les avant / après et les réalisations du mois."/>
-  <link rel="stylesheet" href="css/styles.min.css"/>
-  <link rel="icon" type="image/png" href="assets/favicon.png"/>
-  <link rel="manifest" href="site.webmanifest"/>
-  <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png"/>
-  <link rel="canonical" href="https://www.domuspremium.fr/atelier-domus.html"/>
-  <meta name="theme-color" content="#0b1f36"/>
-  <meta property="og:type" content="website"/>
-  <meta property="og:site_name" content="Domus Premium"/>
-  <meta property="og:title" content="Atelier Domus Premium | Domus Premium"/>
-  <meta property="og:description" content="Atelier Domus Premium : relooking et seconde vie des meubles anciens. Découvrez les avant / après et les réalisations du mois."/>
-  <meta property="og:url" content="https://www.domuspremium.fr/atelier-domus.html"/>
-  <meta property="og:image" content="https://www.domuspremium.fr/assets/atelier/atelier-domus-hero-1600.webp"/>
-  <meta property="og:locale" content="fr_FR"/>
-  <meta name="twitter:card" content="summary_large_image"/>
-
-  <style>
-    :root{
-      --navy:#0b1f36;
-      --gold:#c9a24a;
-      --ink:#1f2a37;
-      --soft:#f8fafc;
-      --line:#e3e8ef;
-      --shadow:0 18px 44px rgba(11,31,54,.10);
-    }
-
-    body{
-      background:linear-gradient(180deg,#f8fafc 0,#eef3f9 100%);
-      color:var(--ink);
-    }
-
-    .atelier-hero{
-      background:var(--navy);
-      width:100%;
-    }
-
-    .atelier-hero picture,
-    .atelier-hero img{
-      display:block;
-      width:100%;
-    }
-
-    .atelier-hero img{
-      height:auto;
-    }
-
-    .atelier-wrap{
-      padding:34px 0 72px;
-    }
-
-    .atelier-panel,
-    .atelier-presentation,
-    .atelier-month{
-      background:#fff;
-      border:1px solid var(--line);
-      border-radius:22px;
-      box-shadow:var(--shadow);
-      padding:28px 30px;
-      max-width:980px;
-      margin:0 auto 24px;
-    }
-
-    .atelier-panel h1,
-    .atelier-presentation h2,
-    .atelier-month h2{
-      margin:0 0 12px;
-      color:var(--navy);
-      line-height:1.15;
-    }
-
-    .atelier-panel h1{
-      font-size:clamp(2rem,3.2vw,3rem);
-      margin-bottom:8px;
-    }
-
-    .atelier-tagline{
-      margin:0 0 12px;
-      color:var(--gold);
-      font-weight:700;
-      font-size:clamp(1.05rem,1.6vw,1.25rem);
-    }
-
-    .atelier-panel .section-lead,
-    .atelier-month .section-lead{
-      margin:0;
-      color:#5f6f84;
-      font-size:clamp(1rem,1.3vw,1.08rem);
-      max-width:72ch;
-    }
-
-    .atelier-presentation p{
-      margin:0 0 14px;
-      color:#334155;
-      line-height:1.75;
-      font-size:1.02rem;
-    }
-
-    .atelier-presentation p:last-child{
-      margin-bottom:0;
-    }
-
-    .atelier-month{
-      margin-bottom:0;
-    }
-
-    .atelier-month .section-lead{
-      margin-bottom:0;
-    }
-
-    @media (max-width:768px){
-      .atelier-wrap{
-        padding:24px 0 56px;
-      }
-
-      .atelier-panel,
-      .atelier-presentation,
-      .atelier-month{
-        padding:22px 18px;
-        border-radius:18px;
-        margin-bottom:18px;
-      }
-
-      .atelier-panel h1{
-        font-size:2rem;
-      }
-
-      .atelier-presentation p{
-        font-size:1rem;
-        line-height:1.7;
-      }
-    }
-  </style>
-
-<style>
-  /* Réalisations du mois — Atelier Domus Premium */
-  .atelier-month-grid{
-    display:grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap:18px;
-    margin-top:16px;
-  }
-  .atelier-month-card{
-    margin:0;
-    background:#fff;
-    border:1px solid #e6e8ee;
-    border-radius:18px;
-    overflow:hidden;
-    box-shadow:0 8px 24px rgba(15,23,42,.06);
-  }
-  .atelier-month-link{display:block; text-decoration:none;}
-  .atelier-month-card img{width:100%; height:auto; display:block;}
-  .atelier-month-card figcaption{
-    padding:12px 14px;
-    color:#334155;
-    font-size:.98rem;
-    line-height:1.35;
-  }
-  .atelier-month-card .sold{
-    color:#b42318;
-    font-weight:700;
-    text-transform:uppercase;
-    letter-spacing:.4px;
-  }
-  @media (max-width: 900px){
-    .atelier-month-grid{grid-template-columns: 1fr;}
-  }
-</style>
-
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Aérogommage et décapage de meubles à Rennes | Atelier Domus</title>
+  <meta name="description" content="Atelier Domus Premium : aérogommage, décapage de meubles en bois et rénovation de mobilier à Parthenay-de-Bretagne, Rennes et l'ouest rennais. Estimation sur photos.">
+  <link rel="canonical" href="https://www.domuspremium.fr/atelier-domus.html">
+  <link rel="icon" href="assets/favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+  <meta name="theme-color" content="#0b1f36">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Domus Premium">
+  <meta property="og:title" content="Aérogommage et décapage à Rennes | Atelier Domus">
+  <meta property="og:description" content="Redonnez vie à vos meubles : décapage, rénovation et relooking. Devis sur photos.">
+  <meta property="og:url" content="https://www.domuspremium.fr/atelier-domus.html">
+  <meta property="og:image" content="https://www.domuspremium.fr/assets/atelier/aerogommage-bois-brut-illustration.webp">
+  <meta property="og:locale" content="fr_FR">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="css/atelier-domus-v2.css">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"Service","name":"Aérogommage et décapage de meubles","serviceType":"Aérogommage et rénovation de mobilier","provider":{"@type":"LocalBusiness","name":"Domus Premium","url":"https://www.domuspremium.fr/","telephone":"+33743633549","email":"contact@domuspremium.fr"},"url":"https://www.domuspremium.fr/atelier-domus.html","areaServed":["Parthenay-de-Bretagne","Rennes","Pacé","Vezin-le-Coquet","L'Hermitage","Mordelles","Bédée","Montfort-sur-Meu"]}
+  </script>
 </head>
 <body>
+  <a class="skip" href="#contenu">Aller au contenu</a>
   <header class="site-header">
-    <div class="container nav">
-      <a class="brand" href="/index.html#top">
-        <picture>
-          <source srcset="assets/logo.webp" type="image/webp"/>
-          <img src="assets/logo.jpg" alt="Logo Domus Premium" width="160" height="120" loading="lazy"/>
-        </picture>
-        <span>Domus Premium</span>
+    <div class="shell nav">
+      <a class="brand" href="index.html" aria-label="Retour au site Domus Premium">
+        <img src="assets/logo.webp" alt="" width="58" height="58">
+        <span><strong>Atelier Domus</strong><small>Domus Premium</small></span>
       </a>
-
-      <button class="nav-toggle" aria-label="Ouvrir le menu" aria-controls="primary-nav" aria-expanded="false">
-        <span></span><span></span><span></span>
-      </button>
-
-      <nav class="nav-links" id="primary-nav">
-        <a href="/index.html#services">Prestations</a>
-        <a href="/index.html#tarifs">Tarifs</a>
-        <a href="/index.html#realisations">Nos réalisations</a>
-        <a href="/index.html#apropos">À propos</a>
-        <a href="/faq.html">FAQ</a>
-        <a href="/atelier-domus.html" aria-current="page">Atelier Domus</a>
-        <a class="btn btn-gold" href="/index.html#contact">Contact</a>
+      <button class="nav-toggle" aria-label="Ouvrir le menu" aria-controls="primary-nav" aria-expanded="false"><span></span><span></span><span></span></button>
+      <nav class="nav-links" id="primary-nav" aria-label="Navigation principale">
+        <a href="index.html">Petits travaux</a>
+        <a href="#prestations">Prestations</a>
+        <a href="#tarifs">Tarifs</a>
+        <a href="#faq">FAQ</a>
+        <a class="button button-gold nav-cta" href="#devis">Demander un devis</a>
       </nav>
     </div>
   </header>
-
-  <main>
-    <section class="atelier-hero">
-      <picture>
-        <source type="image/webp" srcset="assets/atelier/atelier-domus-hero-1200.webp 1200w, assets/atelier/atelier-domus-hero-1600.webp 1600w, assets/atelier/atelier-domus-hero-2048.webp 2048w" sizes="100vw"/>
-        <img src="assets/atelier/atelier-domus-hero-1600.webp" alt="Atelier Domus Premium — avant / après restauration de meuble" loading="eager" decoding="async"/>
-      </picture>
+  <main id="contenu">
+    <section class="hero" aria-labelledby="titre-page">
+      <div class="shell hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Aérogommage &amp; décapage · Rennes et l'ouest rennais</p>
+          <h1 id="titre-page">Révélez le bois.<br>Redonnez vie à<br class="desktop-break"> <em>vos meubles.</em></h1>
+          <p class="hero-intro">Retrouvez la beauté naturelle de vos meubles anciens. Confiez-nous le décapage de vos vernis, peintures et lasures, puis choisissez le style qui vous ressemble.</p>
+          <div class="hero-actions">
+            <a class="button button-gold" href="#devis">Demander un devis sur photo <span aria-hidden="true">→</span></a>
+            <a class="button button-outline" href="#tarifs">Voir les tarifs</a>
+          </div>
+          <p class="hero-local">Secteur Parthenay-de-Bretagne · Pacé · Rennes</p>
+        </div>
+        <figure class="hero-figure">
+          <div class="comparison" id="comparison" style="--split:48%">
+            <img class="compare-after" src="assets/atelier/aerogommage-bois-brut-illustration.webp" width="1536" height="1024" alt="Illustration d'un buffet ancien revenu à un aspect bois brut." fetchpriority="high">
+            <img class="compare-before" src="assets/atelier/aerogommage-bois-verni-illustration.webp" width="1536" height="1024" alt="Illustration du même buffet avec finition foncée.">
+            <span class="compare-tag before">Avant</span><span class="compare-tag after">Après</span>
+            <div class="compare-divider" aria-hidden="true"><span>‹ ›</span></div>
+            <input id="compare-range" class="compare-range" type="range" min="0" max="100" value="48" aria-label="Comparer l'aspect verni et l'aspect bois brut">
+          </div>
+          <figcaption><span>Faites glisser pour comparer</span><small>Illustration du procédé — visuels générés</small></figcaption>
+        </figure>
+      </div>
     </section>
-
-    <section class="atelier-wrap">
-      <div class="container">
-        <div class="atelier-panel">
-          <h1>Atelier Domus Premium</h1>
-          <p class="atelier-tagline">Une seconde vie, c’est possible !</p>
-          <p class="section-lead">Relooking et seconde vie des meubles anciens. Découvrez les avant / après et les réalisations du mois.</p>
+    <div class="benefits" aria-label="Nos engagements">
+      <div class="shell benefits-grid">
+        <div><strong>Décapage adapté au support</strong><span>Pression et abrasif choisis selon le matériau.</span></div>
+        <div><strong>Préservez vos meubles</strong><span>Révélez le veinage et les détails du bois.</span></div>
+        <div><strong>Un prix avant de commencer</strong><span>Estimation personnalisée sur photos.</span></div>
+      </div>
+    </div>
+    <section class="section services" id="prestations">
+      <div class="shell">
+        <div class="section-heading">
+          <h2>Quel support souhaitez-vous décaper&nbsp;?</h2>
+          <p>Du meuble de famille aux objets de caractère, chaque projet est étudié selon son état et sa matière.</p>
         </div>
-
-        <div class="atelier-presentation">
-          <h2>L’esprit de l’Atelier Domus Premium</h2>
-          <p>Atelier Domus Premium se construit autour d’une spécialisation claire : l’ébénisterie de rénovation et le relooking de haute qualité sur meubles en bois massif. Ici, l’objectif est de sublimer l’essence — noyer, chêne, merisier — pour retrouver le cachet d’origine et révéler le veinage, la matière et la finesse des assemblages.</p>
-          <p>Deux approches complémentaires guident l’atelier : côté conservation, un travail de soin, de respect de l’époque et de transmission — <em>la restauration qui révèle l’essence du bois noble</em>. Côté relooking, place à la transformation et à la personnalisation : jeux de contrastes (bois brut / peinture mate), lignes sobres, et styles Néo‑Rustique ou Brut Contemporain. Aujourd’hui, cette passion du bois est devenue une aventure commune avec ma femme : nous partageons le même goût du travail bien fait et l’envie de redonner une seconde vie aux meubles, et c’est ensemble que nous lançons l’activité Atelier Domus Premium, dans la continuité de l’exigence Domus Premium : un rendu durable, propre et soigné.</p>
+        <div class="service-grid">
+          <article class="service-card featured">
+            <span class="service-kicker">Bois &amp; mobilier</span>
+            <h3>Meubles en bois massif</h3>
+            <p>Buffets, tables, chaises, commodes, armoires et meubles moulurés : retirez les anciennes finitions et retrouvez une base brute.</p>
+            <ul><li>Meubles vernis, peints ou lasurés</li><li>Moulures, angles et détails</li><li>Préparation avant nouvelle finition</li></ul>
+            <a href="#tarifs" class="text-link">Consulter les tarifs mobilier <span>→</span></a>
+          </article>
+          <article class="service-card">
+            <span class="service-kicker">Bois &amp; éléments de maison</span>
+            <h3>Portes, volets &amp; boiseries</h3>
+            <p>Décapage d'éléments anciens selon leurs dimensions, leur état et les modalités d'intervention possibles.</p>
+            <ul><li>Portes et volets</li><li>Éléments démontables</li><li>Boiseries sur étude du projet</li></ul>
+            <a href="#devis" class="text-link" data-choice="Portes, volets ou boiseries">Demander une estimation <span>→</span></a>
+          </article>
+          <article class="service-card">
+            <span class="service-kicker">Métaux &amp; objets</span>
+            <h3>Objets et pièces métalliques</h3>
+            <p>Étude du décapage de certaines pièces pour enlever les anciens revêtements ou préparer une nouvelle protection.</p>
+            <ul><li>Petits objets et pièces</li><li>Cadres de vélo, mobilier métallique</li><li>Faisabilité à confirmer</li></ul>
+            <a href="#devis" class="text-link" data-choice="Métal ou objet ancien">Parler de mon projet <span>→</span></a>
+          </article>
         </div>
-
-        <div class="atelier-month" id="realisations-mois">
-          <h2>Réalisations du mois</h2>
-          <p class="section-lead">Chaque mois, une sélection de transformations et de détails de finition.</p>
-          
-<div class="atelier-month-grid">
-  <figure class="atelier-month-card">
-    <a class="atelier-month-link" href="assets/atelier/atelier-2026-04-banc-coffre-vendu-1024.webp" aria-label="Banc coffre ancien relooké — Avant / Après — Vendu (210 €)">
-      <picture>
-        <source type="image/webp"
-          srcset="assets/atelier/atelier-2026-04-banc-coffre-vendu-480.webp 480w, assets/atelier/atelier-2026-04-banc-coffre-vendu-800.webp 800w, assets/atelier/atelier-2026-04-banc-coffre-vendu-1024.webp 1024w"
-          sizes="(max-width: 768px) 92vw, 520px"/>
-        <img src="assets/atelier/atelier-2026-04-banc-coffre-vendu-800.jpg" alt="Banc coffre ancien — Avant / Après — Prix 210 € — Vendu" loading="lazy" decoding="async"/>
-      </picture>
-    </a>
-    <figcaption>Banc coffre ancien relooké — Prix : 210 € — <span class="sold">Vendu</span></figcaption>
-  </figure>
-</div>
-
-<!-- Ajoute ici tes cartes / photos de meubles restaurés -->
+      </div>
+    </section>
+    <section class="section options">
+      <div class="shell options-grid">
+        <div class="options-copy">
+          <p class="eyebrow dark">Une seconde vie, c'est possible</p>
+          <h2>Le décapage n'est que<br class="desktop-break"> le début.</h2>
+          <p>Vous aimez un meuble pour son histoire, mais sa finition ne correspond plus à votre intérieur&nbsp;? L'Atelier Domus vous aide à repartir sur une base saine, à personnaliser votre mobilier ou à préparer vous-même sa nouvelle finition.</p>
+        </div>
+        <div class="option-list">
+          <article><div><h3>Décapage seul</h3><p>Le support est préparé pour votre projet de rénovation. Vous choisissez ensuite sa protection ou sa peinture.</p></div></article>
+          <article><div><h3>Décapage et finition</h3><p>Huile, vernis ou peinture : finition étudiée et chiffrée séparément selon vos envies et la compatibilité du support.</p></div></article>
+          <article><div><h3>Relooking &amp; rénovation</h3><p>Une transformation personnalisée pour conserver le charme du mobilier ancien et l'adapter à votre intérieur.</p></div></article>
+        </div>
+      </div>
+    </section>
+    <section class="section pricing" id="tarifs">
+      <div class="shell">
+        <div class="section-heading pricing-heading">
+          <div><p class="eyebrow dark">Tarifs de lancement</p><h2>Une idée du prix, tout de suite.</h2><p>Tarifs de départ pour le décapage seul. Cliquez sur un type de meuble pour préparer votre demande.</p></div>
+          <span class="pricing-note">Prix TTC · par pièce</span>
+        </div>
+        <div class="price-grid">
+          <a class="price-card" href="#devis" data-choice="Chaise"><span>Chaise</span><div><small>À partir de</small><strong>50&nbsp;€</strong></div><span class="price-arrow" aria-hidden="true">↗</span></a>
+          <a class="price-card" href="#devis" data-choice="Table de chevet"><span>Table de chevet</span><div><small>À partir de</small><strong>65&nbsp;€</strong></div><span class="price-arrow" aria-hidden="true">↗</span></a>
+          <a class="price-card" href="#devis" data-choice="Table basse"><span>Table basse</span><div><small>À partir de</small><strong>150&nbsp;€</strong></div><span class="price-arrow" aria-hidden="true">↗</span></a>
+          <a class="price-card" href="#devis" data-choice="Bureau"><span>Bureau</span><div><small>À partir de</small><strong>170&nbsp;€</strong></div><span class="price-arrow" aria-hidden="true">↗</span></a>
+          <a class="price-card" href="#devis" data-choice="Table à manger"><span>Table à manger</span><div><small>À partir de</small><strong>220&nbsp;€</strong></div><span class="price-arrow" aria-hidden="true">↗</span></a>
+          <a class="price-card" href="#devis" data-choice="Buffet bas 2 portes"><span>Buffet 2 portes</span><div><small>À partir de</small><strong>220&nbsp;€</strong></div><span class="price-arrow" aria-hidden="true">↗</span></a>
+          <a class="price-card" href="#devis" data-choice="Commode"><span>Commode</span><div><small>À partir de</small><strong>220&nbsp;€</strong></div><span class="price-arrow" aria-hidden="true">↗</span></a>
+          <a class="price-card" href="#devis" data-choice="Armoire"><span>Armoire</span><div><small>À partir de</small><strong>330&nbsp;€</strong></div><span class="price-arrow" aria-hidden="true">↗</span></a>
+        </div>
+        <p class="price-conditions">Les prix varient selon les dimensions, le revêtement, les faces à traiter et la complexité. Démontage important, transport, ponçage complémentaire et finitions éventuelles sont chiffrés séparément. Autres supports sur devis.</p>
+      </div>
+    </section>
+    <section class="section estimate" id="devis">
+      <div class="shell estimate-grid">
+        <div class="estimate-copy">
+          <h2>Votre meuble mérite une seconde vie.</h2>
+          <p>Décrivez votre projet en quelques instants. Vous pourrez ensuite joindre vos photos directement dans WhatsApp ou par e-mail pour obtenir une estimation gratuite, sans engagement.</p>
+          <div class="steps">
+            <div><b>1</b><span><strong>Décrivez le support</strong><small>Type de meuble et dimensions approximatives.</small></span></div>
+            <div><b>2</b><span><strong>Envoyez des photos</strong><small>Vue générale, détails et état du revêtement.</small></span></div>
+            <div><b>3</b><span><strong>Recevez votre devis</strong><small>Prix et modalités définis avant accord.</small></span></div>
+          </div>
+          <a class="phone-link" href="tel:+33743633549">Une question ? <strong>07 43 63 35 49</strong></a>
+        </div>
+        <form class="estimate-form" id="estimate-form">
+          <h3>Demander mon devis</h3>
+          <p>Renseignez ce que vous connaissez. Les dimensions et les photos facilitent le chiffrage.</p>
+          <div class="form-grid">
+            <label for="support">Votre support (obligatoire)<select id="support" name="support" required>
+              <option value="">Choisir un support</option><option>Chaise</option><option>Table de chevet</option><option>Table basse</option><option>Bureau</option><option>Table à manger</option><option>Buffet bas 2 portes</option><option>Buffet bas 3 portes</option><option>Commode</option><option>Armoire</option><option>Autre meuble</option><option>Portes, volets ou boiseries</option><option>Métal ou objet ancien</option><option>Autre support</option>
+            </select></label>
+            <label for="dimensions">Dimensions / quantité<input id="dimensions" name="dimensions" placeholder="Ex. 130 × 90 cm, 1 meuble"></label>
+            <label for="objectif">Résultat souhaité<select id="objectif" name="objectif"><option>Décapage seul</option><option>Décapage et finition</option><option>Relooking / rénovation</option><option>À définir ensemble</option></select></label>
+            <label for="commune">Votre commune<input id="commune" name="commune" placeholder="Ex. Pacé"></label>
+            <label for="details" class="wide">Informations complémentaires<textarea id="details" name="details" rows="3" placeholder="Essence de bois, vernis ou peinture, état du support…"></textarea></label>
+          </div>
+          <button type="submit" class="button button-gold full">Continuer sur WhatsApp <span aria-hidden="true">→</span></button>
+          <button type="button" class="button button-secondary full" id="email-devis">Continuer par e-mail</button>
+          <p class="form-help">Vous joindrez les photos dans WhatsApp ou votre messagerie. Les informations préremplissent votre message ; vous choisissez ensuite de l’envoyer.</p>
+          <noscript><p>JavaScript est désactivé : <a href="https://wa.me/33743633549">écrivez-nous sur WhatsApp</a> ou <a href="mailto:contact@domuspremium.fr">par e-mail</a>.</p></noscript>
+        </form>
+      </div>
+    </section>
+    <section class="section local-faq" id="faq">
+      <div class="shell local-faq-grid">
+        <div class="local">
+          <p class="eyebrow dark">Un atelier de proximité</p>
+          <h2>Rennes et l'ouest rennais.</h2>
+          <p>Atelier Domus Premium est une activité de Domus Premium dédiée au décapage et à la seconde vie du mobilier, dans le secteur de Parthenay-de-Bretagne.</p>
+          <p>Pacé · Vezin-le-Coquet · L'Hermitage · Mordelles · Bédée · Montfort-sur-Meu · Rennes et alentours.</p>
+          <p>Les modalités de dépôt, retrait ou éventuel transport sont à convenir lors du devis.</p>
+          <a href="#devis" class="text-link">Échanger sur mon projet <span>→</span></a>
+        </div>
+        <div class="faq">
+          <h2>Vos questions fréquentes</h2>
+          <details><summary>Qu'est-ce que l'aérogommage ?</summary><p>C'est un procédé de décapage par projection d'un abrasif fin à basse pression. La technique est ajustée au matériau et au revêtement à retirer.</p></details>
+          <details><summary>Est-ce adapté à tous les meubles ?</summary><p>Le bois massif est généralement bien adapté. Les placages, supports fragiles, bois tendres et anciens revêtements nécessitent une étude préalable. Un essai peut être nécessaire.</p></details>
+          <details><summary>Le meuble peut-il être utilisé aussitôt ?</summary><p>Le décapage retire l'ancienne finition. Selon le résultat, un ponçage complémentaire et une protection adaptée peuvent être nécessaires avant utilisation.</p></details>
+          <details><summary>Comment obtenir un prix précis ?</summary><p>Envoyez plusieurs photos, les dimensions, le revêtement à retirer et les faces à traiter. Le tarif définitif est établi après examen du projet.</p></details>
+          <details><summary>Puis-je faire rénover entièrement mon meuble ?</summary><p>Oui, nous pouvons étudier un projet de relooking ou de finition en complément du décapage, avec un devis spécifique.</p></details>
         </div>
       </div>
     </section>
   </main>
-
-  <footer class="site-footer">
-    <div class="container footer-grid">
-      <div class="foot-brand">
-        <picture>
-          <source srcset="assets/logo.webp" type="image/webp"/>
-          <img src="assets/logo.jpg" alt="Logo Domus Premium" width="120" height="36" loading="lazy"/>
-        </picture>
-        <p>Petits travaux, bricolage &amp; atelier mobilier – Rennes &amp; alentours</p>
-      </div>
-
-      <ul class="foot-links">
-        <li><a href="/index.html#services">Prestations</a></li>
-        <li><a href="/index.html#tarifs">Tarifs</a></li>
-        <li><a href="/index.html#realisations">Nos réalisations</a></li>
-        <li><a href="/atelier-domus.html">Atelier Domus</a></li>
-        <li><a href="/index.html#contact">Contact</a></li>
-        <li><a href="mentions.html">Mentions légales</a></li>
-        <li><a href="confidentialite.html">Politique de confidentialité</a></li>
-      </ul>
-
-      <div class="foot-legal">
-        <p>© <span id="year"></span> Domus Premium – Tous droits réservés.</p>
-      </div>
+  <footer class="footer">
+    <div class="shell footer-grid">
+      <div class="footer-brand"><img src="assets/logo.webp" alt="Domus Premium" width="54" height="54"><div><strong>Atelier Domus</strong><small>Une activité de Domus Premium</small></div></div>
+      <div class="footer-contact"><a href="tel:+33743633549">07 43 63 35 49</a><a href="mailto:contact@domuspremium.fr">contact@domuspremium.fr</a></div>
+      <div class="footer-links"><a href="index.html">Site Domus Premium</a><a href="mentions.html">Mentions légales</a><a href="confidentialite.html">Politique de confidentialité</a></div>
+      <p class="copyright">© <span id="year">2026</span> Domus Premium – Tous droits réservés.</p>
     </div>
   </footer>
-
-  <script defer src="js/main.js"></script>
+  <div class="mobile-cta"><a class="button button-gold" href="#devis">Devis sur photo</a><a class="button button-outline" href="tel:+33743633549">Appeler</a></div>
+  <script src="js/atelier-domus-v2.js" defer></script>
 </body>
 </html>
