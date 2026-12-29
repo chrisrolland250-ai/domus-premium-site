@@ -308,8 +308,8 @@
       </div>
     </section>
     <style>
-      .before-after-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;align-items:start;}
-      .ba-card{align-self:start;height:auto;min-height:0;background:#fff;border:1px solid #e6e8ee;border-radius:18px;padding:18px;box-shadow:0 8px 24px rgba(15,23,42,.06)}
+      .before-after-grid{display:block;columns:2;column-gap:18px;}
+      .before-after-grid > .ba-card{display:inline-block;width:100%;vertical-align:top;box-sizing:border-box;break-inside:avoid;margin:0 0 18px;background:#fff;border:1px solid #e6e8ee;border-radius:18px;padding:18px;box-shadow:0 8px 24px rgba(15,23,42,.06)}
       .ba-card h3{margin:0 0 .45rem;font-size:1.15rem}
       .ba-card p{margin:0 0 1rem;color:#475569}
       .ba-images{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
@@ -320,7 +320,7 @@
       .ba-badge.ba-after{background:#b58c1a}
       .ba-images .gi{display:block;border-radius:12px;overflow:hidden;background:#0b1f36;box-shadow:0 6px 18px rgba(0,0,0,.08)}
       .ba-images img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}
-      @media (max-width:1024px){ .before-after-grid{grid-template-columns:1fr;} }
+      @media (max-width:1024px){ .before-after-grid{columns:1;} }
       @media (max-width:640px){ .ba-images,.ba-images-3,.ba-images-4{grid-template-columns:1fr;} }
       .lb{position:fixed;inset:0;background:rgba(0,0,0,.9);display:none;align-items:center;justify-content:center;z-index:9999;padding:18px}
       .lb img{max-width:95vw;max-height:85vh;border-radius:12px;box-shadow:0 10px 30px rgba(0,0,0,.5)}
